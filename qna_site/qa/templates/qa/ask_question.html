@@ -1,0 +1,21 @@
+{% extends 'qa/base.html' %}
+
+{% block content %}
+
+<h3>Ask Question</h3>
+
+<form method="post">
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <input type="text" name="title" class="form-control" placeholder="Title">
+    </div>
+
+    <div class="mb-3">
+        <textarea name="content" class="form-control" rows="4"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+{% endblock %}
